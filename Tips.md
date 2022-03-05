@@ -11,8 +11,12 @@ Englishのファイルとバージョンが変わった項目などを確認し�
 
 ## Windowsでシムリンク
 
-Stardeus本体のディレクトリから、チェックアウトした翻訳CSVにシムリンクし、
-作業中のファイルを直で見に行くように出来ます。いちいちコピーするのが面倒な場合に。
+Stardeus本体のディレクトリから、チェックアウトした翻訳CSVにシムリンクし、<br>
+作業中のファイルを直で見に行くように出来ます。<br>
+いちいちコピーするのが面倒な場合に。<br>
+<br>
+★シムリンク作成に使用するコマンド<br>
+```mklink リンク名 リンク先フルパス```<br>
 
 1. 管理者権限でコマンドプロンプトを起動
 2. ```mklink C:\Program Files (x86)\Steam\steamapps\common\Stardeus\Stardeus_Data\StreamingAssets\Mods\Core\Translations\Japanese.csv C:\dev\dev_spajus\stardeus-translations\Translations\Japanese.csv``` でリンク作成
