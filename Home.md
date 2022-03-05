@@ -42,7 +42,8 @@ SETTINGS -> LANGUAGES -> JAPANESE で言語設定を変更してください。<
 
 |<img alt="instruction_SETTINGS" src="https://user-images.githubusercontent.com/48115430/156860564-b7ea0189-f658-4f89-b162-685f8516329d.jpg" width="25%">|<img alt="instruction_LANGUAGES" src="https://user-images.githubusercontent.com/48115430/156860576-e387391e-88c8-4cb1-9f7b-6eff16547769.jpg" width="25%">|<img alt="instruction_JAPANESE" src="https://user-images.githubusercontent.com/48115430/156860738-d5259014-f3a2-4084-90c1-7e3684bf4735.jpg" width="25%">|
 
-また、ゲーム自体を再起動しなくてもファイルを再読み込み可能です。詳細は後述のコンソールコマンドに記述してあります。
+また、ゲーム自体を再起動しなくてもファイルを再読み込み可能です。<br>
+詳細は後述のコンソールコマンドに記述してあります。
 
 ## コンソールコマンドによる翻訳処理の確認
 
