@@ -2,10 +2,16 @@
 
 readme.mdに記載の通り、まずはgitの設定とリポジトリのセットアップを行ってください。
 
-英語版の原本のファイルは[オフィシャルのGoogleDrive](https://docs.google.com/spreadsheets/d/1iiaORk6Ma5c2DpijK3oFs08fdk9PAe7QsCoiiBzdEUU/edit?usp=sharing)にあります。<br>
-新しいメッセージが実装されましたら上記から更新して翻訳します。
+英語版の原本のファイルは[オフィシャルのGoogleDrive](https://docs.google.com/spreadsheets/d/1iiaORk6Ma5c2DpijK3oFs08fdk9PAe7QsCoiiBzdEUU/edit?usp=sharing)にあります。
+新しいメッセージが実装されたら上記か、ゲームのアップデート内容から<br>
+日本語化ファイルを差分を見ながら更新して翻訳します。
 
-* このwikiに記載されていることの原本、詳細は<br>readme.md記載のdiscordサーバーのstardeus-translationsのpin留メッセージを参照してください。
+* このwikiに記載されていることの原本、詳細は<br>readme.md記載のdiscordサーバーのstardeus-translationsのpin留メッセージなどを参照してください。
+
+* 翻訳メッセージで、完全に一致するように訳すと変な言い回しになるものや、<br>説明がわかりづらいものはある程度の創作が認められております。
+[開発Spajus氏の発言 in stardeus-translationsチャンネル](https://discord.com/channels/508517073538908170/880124118828220446/948261951027437568)
+
+>when translating, you can also give yourself some creative freedom when it comes to conveying the meaning. if the literal translation is not a good fit, perhaps there is some other word that is very common instead of "skip" or "cancel" that is used often in games, and has a similar logic
 
 ## csvファイルのフォーマットについて
 
@@ -75,8 +81,11 @@ Unixコマンドライクな操作が可能です。
 
 * 表示されなかったり、ゲームが異常停止する場合は```translations validate```してみてください。
 * ```translations show energy.auto.connect.incomplete {置き換え文１} {置き換え文２}```の形で{0}や{1}になっている部分を入力してテスト可能です。
+* reload時にエラーが出た場合、上記のマークアップの不一致、カンマ、文字列の前後のダブルクォーテーションの有無あたりを疑ってみてください。
+* 作業を確定する前に、validateでinvalid,oudated,unknownがそれぞれゼロになっているか確認してください。
+* 該当箇所のゲーム内のチェックで、ある程度進行したセーブデータが必要な場合はsd-otherのチャンネルなどから拾うのがおすすめです
 
-## 翻訳についてのs_yuramaの私的意見
-
+## 翻訳についての私的意見（s-yurama 2022-03-24現在）
 * ゲームが宇宙船上ということで、意図的に「地上」や「建築」という翻訳を避けています。<br>
 地上の構造物ではないのでー。
+* アイテムの説明文はカジュアルな記述が見受けられたので、書き手は主人公を意識してくだけた書き方、<br>その他の通知メッセージや操作系はホストコンピュータであると仮定して丁寧語ベースで翻訳しています。
