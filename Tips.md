@@ -19,4 +19,7 @@ Stardeus本体のディレクトリから、チェックアウトした翻訳CSV
 ```mklink リンク名 リンク先フルパス```<br>
 
 1. 管理者権限でコマンドプロンプトを起動
-2. ```mklink C:\Program Files (x86)\Steam\steamapps\common\Stardeus\Stardeus_Data\StreamingAssets\Mods\Core\Translations\Japanese.csv C:\dev\dev_spajus\stardeus-translations\Translations\Japanese.csv``` でリンク作成
+2. ```mklink C:\Program Files (x86)\Steam\steamapps\common\Stardeus\Stardeus_Data\StreamingAssets\Mods\Core\Translations\Japanese(dev).csv C:\dev\dev_spajus\stardeus-translations\Translations\Japanese.csv``` などとして、リンク作成
+
+※Japanese.csvは既に本体に収容されているため、開発用のシムリンク時は(dev)とつけるなどして読み込めるように名前を変えておく必要があります。
+※steamのインストール先のドライブやパスを変更している場合は読み替えてください。
