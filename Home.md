@@ -86,8 +86,9 @@ Unixコマンドライクな操作が可能です。
 * 該当箇所のゲーム内のチェックで、ある程度進行したセーブデータが必要な場合はsd-otherのチャンネルなどから拾うのがおすすめです
 
 ## その他
-```codex.concept.*```は内容が大きく変更される最中なので、翻訳を行わないでください。<br>
-validationもしばらくは無視されます。<br>
+```codex.concept.*```~~は内容が大きく変更される最中なので、翻訳を行わないでください。~~<br>
+~~validationもしばらくは無視されます。~~<br>
+Codexも実装して動作中です。<br>
 https://discord.com/channels/508517073538908170/880124118828220446/959462157219659866<br>
 >I'll see what to do about it. codex concepts will include massive amounts of text, and they will be changing often for quite a while
 >since next update validity report will ignore keys starting with  codex.concept.*
