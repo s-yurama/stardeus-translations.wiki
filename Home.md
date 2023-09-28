@@ -89,9 +89,9 @@ Unixコマンドライクな操作が可能です。
 ```codex.concept.*```~~は内容が大きく変更される最中なので、翻訳を行わないでください。~~<br>
 ~~validationもしばらくは無視されます。~~<br>
 Codexも実装して動作中です。<br>
-https://discord.com/channels/508517073538908170/880124118828220446/959462157219659866<br>
->I'll see what to do about it. codex concepts will include massive amounts of text, and they will be changing often for quite a while
->since next update validity report will ignore keys starting with  codex.concept.*
+~~https://discord.com/channels/508517073538908170/880124118828220446/959462157219659866~~<br>
+>~~I'll see what to do about it. codex concepts will include massive amounts of text, and they will be changing often for quite a while~~
+>~~since next update validity report will ignore keys starting with  codex.concept.*~~
 
 ## 翻訳についての私的意見（s-yurama 2022-03-24現在）
 * ゲームが宇宙船上ということで、意図的に「地上」や「建築」という翻訳を避けています。<br>
